@@ -40,6 +40,16 @@ Combustion chemistry, thermal power, IC engines, and industrial exhaust all link
 4. **India `SO2` Heatmap (`folium`)**
    * Renders state boundaries from GeoJSON with `tiles=None` and plots normalized `SO2` intensity across cities alongside station markers.
 
+     <img width="2994" height="2045" alt="airquality project" src="https://github.com/user-attachments/assets/aed4ce9c-4bf9-428c-b992-a2dd167286fc" />
+     <img width="1028" height="590" alt="air1" src="https://github.com/user-attachments/assets/d6160f2c-578d-491d-993b-24ed9d4f8e5b" />
+     <img width="1010" height="590" alt="air3" src="https://github.com/user-attachments/assets/5eab8208-b9bb-4599-b7b1-03293357d616" />
+     <img width="1769" height="641" alt="air2" src="https://github.com/user-attachments/assets/5687f98e-2821-4c84-9424-ca8d90cd5492" />
+
+     
+
+
+
+
 ## Repository Structure (Example)
 
 ```text
